@@ -1,23 +1,36 @@
 body {
-    background-color: #eef2f7; 
+    background-image:url(fonodo2.jpg);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     padding: 30px;
 }
 
 h1 {
-    color: #2c3e50; 
+    color: #c9fffc; 
     font-size: 28px;
     text-align: center;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 p {
-    margin: 14px;
-    font-size: 16px;
+    margin: 17px;
+    font-size: 19px;
     line-height: 1.6;
-    background: white;
+    background: rgb(169, 216, 255);
     padding: 15px;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-    border: 1px solid #d1d8e0;
+    border-radius: 10px;
+    box-shadow: 0 6px 8x rgba(0, 0, 0, 0.05);
+    border: 1px solid #0bf0dd;
 }
+h4 {
+    color: #c9fffc; 
+}
+th{
+    color: #c9fffc;
+}
+td{
+    color: #ffffff;
+}
+li{
+    color: #ffffff;
+}
+
